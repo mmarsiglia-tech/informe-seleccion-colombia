@@ -39,7 +39,7 @@ const firebaseConfig = {
 const app = initializeApp(firebaseConfig);
 const db = getFirestore(app);
 
-// BASE HISTÓRICA COMPLETA (53 PARTIDOS CON ESTADÍSTICAS ACTUALIZADAS)
+// BASE HISTÓRICA COMPLETA (54 PARTIDOS CON ESTADÍSTICAS ACTUALIZADAS)
 const historicalData = [
   {
     "id": "hist_01",
@@ -1259,6 +1259,29 @@ const historicalData = [
     "tirosEsquina": null,
     "fueraLugar": null,
     "esHistorico": true
+  },
+  {
+    "id": "hist_54",
+    "numero": 54,
+    "fecha": "2026-11-28",
+    "rival": "Australia",
+    "golesCol": 1,
+    "golesRiv": 3,
+    "tipo": "Fecha Fifa",
+    "resultado": "Perdido",
+    "ranking": 15,
+    "confederacion": "AFC",
+    "remates": 7,
+    "rematesArco": 2,
+    "posesion": 53.0,
+    "pases": 435,
+    "precisionPases": 86.21,
+    "faltas": 6,
+    "amarillas": 1,
+    "rojas": 0,
+    "tirosEsquina": 3,
+    "fueraLugar": 5,
+    "esHistorico": true
   }
 ];
 
@@ -1827,7 +1850,7 @@ export default function App() {
         batch.set(docRef, item);
       });
       await batch.commit();
-      alert("¡Éxito! Los 53 partidos históricos y sus estadísticas quedaron guardados en Firebase.");
+      alert("¡Éxito! Los 54 partidos históricos y sus estadísticas quedaron guardados en Firebase.");
     } catch (error) {
       console.error(error);
       alert("Error al sincronizar: verifica que las Reglas en Firestore permitan lectura y escritura (allow read, write: if true;).");
@@ -3132,7 +3155,7 @@ export default function App() {
                         <span>Respaldo en Firebase ({partidos.length} PJ)</span>
                       </h3>
                       <p className="text-xs text-gray-600 mt-1">
-                        Sube o actualiza los 53 partidos históricos con sus estadísticas en Firestore.
+                        Sube o actualiza los 54 partidos históricos con sus estadísticas en Firestore.
                       </p>
                     </div>
                     <button
@@ -3142,7 +3165,7 @@ export default function App() {
                       className="w-full bg-brand-dark text-white text-xs font-bold px-4 py-2.5 rounded-lg hover:bg-brand-light transition flex items-center justify-center space-x-2 disabled:opacity-50"
                     >
                       <UploadCloud size={16} />
-                      <span>{syncing ? 'Subiendo...' : 'Sincronizar 53 en Firebase'}</span>
+                      <span>{syncing ? 'Subiendo...' : 'Sincronizar 54 en Firebase'}</span>
                     </button>
                   </div>
 
