@@ -48,7 +48,7 @@ const historicalData = [
     "rival": "Estados Unidos",
     "golesCol": 0,
     "golesRiv": 0,
-    "tipo": "Fecha Fifa",
+    "tipo": "Fecha FIFA",
     "resultado": "Empatado",
     "ranking": 2,
     "confederacion": "Concacaf",
@@ -71,7 +71,7 @@ const historicalData = [
     "rival": "Estados Unidos",
     "golesCol": 0,
     "golesRiv": 3,
-    "tipo": "Fecha Fifa",
+    "tipo": "Fecha FIFA",
     "resultado": "Perdido",
     "ranking": 2,
     "confederacion": "Concacaf",
@@ -94,7 +94,7 @@ const historicalData = [
     "rival": "Nueva Zelanda",
     "golesCol": 0,
     "golesRiv": 0,
-    "tipo": "Fecha Fifa",
+    "tipo": "Fecha FIFA",
     "resultado": "Empatado",
     "ranking": 33,
     "confederacion": "OFC",
@@ -117,7 +117,7 @@ const historicalData = [
     "rival": "Nueva Zelanda",
     "golesCol": 1,
     "golesRiv": 0,
-    "tipo": "Fecha Fifa",
+    "tipo": "Fecha FIFA",
     "resultado": "Ganado",
     "ranking": 33,
     "confederacion": "OFC",
@@ -232,7 +232,7 @@ const historicalData = [
     "rival": "Mexico",
     "golesCol": 1,
     "golesRiv": 0,
-    "tipo": "Fecha Fifa",
+    "tipo": "Fecha FIFA",
     "resultado": "Ganado",
     "ranking": 28,
     "confederacion": "Concacaf",
@@ -255,7 +255,7 @@ const historicalData = [
     "rival": "Guatemala",
     "golesCol": 3,
     "golesRiv": 0,
-    "tipo": "Fecha Fifa",
+    "tipo": "Fecha FIFA",
     "resultado": "Ganado",
     "ranking": 82,
     "confederacion": "Concacaf",
@@ -278,7 +278,7 @@ const historicalData = [
     "rival": "Venezuela",
     "golesCol": 2,
     "golesRiv": 0,
-    "tipo": "Fecha Fifa",
+    "tipo": "Fecha FIFA",
     "resultado": "Ganado",
     "ranking": 42,
     "confederacion": "Conmebol",
@@ -301,7 +301,7 @@ const historicalData = [
     "rival": "Venezuela",
     "golesCol": 3,
     "golesRiv": 0,
-    "tipo": "Fecha Fifa",
+    "tipo": "Fecha FIFA",
     "resultado": "Ganado",
     "ranking": 42,
     "confederacion": "Conmebol",
@@ -324,7 +324,7 @@ const historicalData = [
     "rival": "Ecuador",
     "golesCol": 1,
     "golesRiv": 2,
-    "tipo": "Fecha Fifa",
+    "tipo": "Fecha FIFA",
     "resultado": "Perdido",
     "ranking": 60,
     "confederacion": "Conmebol",
@@ -439,7 +439,7 @@ const historicalData = [
     "rival": "Brazil",
     "golesCol": 1,
     "golesRiv": 1,
-    "tipo": "Fecha Fifa",
+    "tipo": "Fecha FIFA",
     "resultado": "Empatado",
     "ranking": 7,
     "confederacion": "Conmebol",
@@ -462,7 +462,7 @@ const historicalData = [
     "rival": "Brazil",
     "golesCol": 1,
     "golesRiv": 3,
-    "tipo": "Fecha Fifa",
+    "tipo": "Fecha FIFA",
     "resultado": "Perdido",
     "ranking": 7,
     "confederacion": "Conmebol",
@@ -485,7 +485,7 @@ const historicalData = [
     "rival": "Argentina",
     "golesCol": 1,
     "golesRiv": 1,
-    "tipo": "Fecha Fifa",
+    "tipo": "Fecha FIFA",
     "resultado": "Empatado",
     "ranking": 30,
     "confederacion": "Conmebol",
@@ -577,7 +577,7 @@ const historicalData = [
     "rival": "Japón",
     "golesCol": 1,
     "golesRiv": 1,
-    "tipo": "Fecha Fifa",
+    "tipo": "Fecha FIFA",
     "resultado": "Empatado",
     "ranking": 5,
     "confederacion": "AFC",
@@ -623,7 +623,7 @@ const historicalData = [
     "rival": "Corea del Sur",
     "golesCol": 1,
     "golesRiv": 0,
-    "tipo": "Fecha Fifa",
+    "tipo": "Fecha FIFA",
     "resultado": "Ganado",
     "ranking": 17,
     "confederacion": "AFC",
@@ -646,7 +646,7 @@ const historicalData = [
     "rival": "Corea del Sur",
     "golesCol": 1,
     "golesRiv": 1,
-    "tipo": "Fecha Fifa",
+    "tipo": "Fecha FIFA",
     "resultado": "Empatado",
     "ranking": 17,
     "confederacion": "AFC",
@@ -669,7 +669,7 @@ const historicalData = [
     "rival": "Mexico",
     "golesCol": 0,
     "golesRiv": 0,
-    "tipo": "Fecha Fifa",
+    "tipo": "Fecha FIFA",
     "resultado": "Empatado",
     "ranking": 28,
     "confederacion": "Concacaf",
@@ -692,7 +692,7 @@ const historicalData = [
     "rival": "Mexico",
     "golesCol": 0,
     "golesRiv": 1,
-    "tipo": "Fecha Fifa",
+    "tipo": "Fecha FIFA",
     "resultado": "Perdido",
     "ranking": 28,
     "confederacion": "Concacaf",
@@ -715,7 +715,7 @@ const historicalData = [
     "rival": "Venezuela",
     "golesCol": 0,
     "golesRiv": 0,
-    "tipo": "Copa America",
+    "tipo": "Copa América",
     "resultado": "Empatado",
     "ranking": 42,
     "confederacion": "Conmebol",
@@ -738,7 +738,7 @@ const historicalData = [
     "rival": "Paraguay",
     "golesCol": 4,
     "golesRiv": 1,
-    "tipo": "Copa America",
+    "tipo": "Copa América",
     "resultado": "Ganado",
     "ranking": 44,
     "confederacion": "Conmebol",
@@ -761,7 +761,7 @@ const historicalData = [
     "rival": "Bolivia",
     "golesCol": 8,
     "golesRiv": 0,
-    "tipo": "Copa America",
+    "tipo": "Copa América",
     "resultado": "Ganado",
     "ranking": 115,
     "confederacion": "Conmebol",
@@ -784,7 +784,7 @@ const historicalData = [
     "rival": "Brazil",
     "golesCol": 0,
     "golesRiv": 0,
-    "tipo": "Copa America",
+    "tipo": "Copa América",
     "resultado": "Empatado",
     "ranking": 7,
     "confederacion": "Conmebol",
@@ -807,7 +807,7 @@ const historicalData = [
     "rival": "Argentina",
     "golesCol": 0,
     "golesRiv": 0,
-    "tipo": "Copa America",
+    "tipo": "Copa América",
     "resultado": "Empatado",
     "ranking": 30,
     "confederacion": "Conmebol",
@@ -830,7 +830,7 @@ const historicalData = [
     "rival": "Brazil",
     "golesCol": 4,
     "golesRiv": 4,
-    "tipo": "Copa America",
+    "tipo": "Copa América",
     "resultado": "Empatado",
     "ranking": 7,
     "confederacion": "Conmebol",
@@ -1221,7 +1221,7 @@ const historicalData = [
     "rival": "Venezuela",
     "golesCol": 1,
     "golesRiv": 0,
-    "tipo": "Fecha Fifa",
+    "tipo": "Fecha FIFA",
     "resultado": "Ganado",
     "ranking": 42,
     "confederacion": "Conmebol",
@@ -1244,7 +1244,7 @@ const historicalData = [
     "rival": "Venezuela",
     "golesCol": 2,
     "golesRiv": 1,
-    "tipo": "Fecha Fifa",
+    "tipo": "Fecha FIFA",
     "resultado": "Ganado",
     "ranking": 42,
     "confederacion": "Conmebol",
@@ -1267,7 +1267,7 @@ const historicalData = [
     "rival": "Australia",
     "golesCol": 1,
     "golesRiv": 3,
-    "tipo": "Fecha Fifa",
+    "tipo": "Fecha FIFA",
     "resultado": "Perdido",
     "ranking": 15,
     "confederacion": "AFC",
@@ -1290,7 +1290,7 @@ const historicalData = [
     "rival": "Australia",
     "golesCol": 1,
     "golesRiv": 1,
-    "tipo": "Fecha Fifa",
+    "tipo": "Fecha FIFA",
     "resultado": "Empatado",
     "ranking": 15,
     "confederacion": "AFC",
@@ -1351,7 +1351,7 @@ const emptyMatchForm = {
   golesCol: '',
   golesRiv: '',
   fecha: '',
-  tipo: 'Fecha Fifa',
+  tipo: 'Fecha FIFA',
   remates: '',
   rematesArco: '',
   posesion: '',
@@ -1362,6 +1362,31 @@ const emptyMatchForm = {
   rojas: '',
   tirosEsquina: '',
   fueraLugar: ''
+};
+
+const tiposTorneoCatalogo = [
+  'Amistoso',
+  'Centro Americanos',
+  'Copa América',
+  'Copa Oro',
+  'Fecha FIFA',
+  'Liga de Naciones',
+  'Olímpicos 2024',
+  'She B. Cup'
+];
+
+const normalizarTextoClave = (str) =>
+  (str || '')
+    .toString()
+    .trim()
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '');
+
+const normalizarTipoTorneo = (valor) => {
+  const clave = normalizarTextoClave(valor);
+  const encontrado = tiposTorneoCatalogo.find(t => normalizarTextoClave(t) === clave);
+  return encontrado || (valor || '').toString().trim() || 'Fecha FIFA';
 };
 
 // Cargador dinámico de SheetJS para exportar .xlsx sin dependencias externas en build
@@ -1404,10 +1429,12 @@ export default function App() {
 
   // Estados para filas desplegables en Rendimiento
   const [expandedRankings, setExpandedRankings] = useState({});
+  const [expandedTorneos, setExpandedTorneos] = useState({});
   const [expandedConfeds, setExpandedConfeds] = useState({});
 
   // Estados para filas desplegables en Estadísticas
   const [expandedStatsRankings, setExpandedStatsRankings] = useState({});
+  const [expandedStatsTorneos, setExpandedStatsTorneos] = useState({});
   const [expandedStatsConfeds, setExpandedStatsConfeds] = useState({});
 
   // Estado para la protección de PIN
@@ -1613,6 +1640,34 @@ export default function App() {
   const top20Stats = useMemo(() => ({ ...calcEstadisticasJuego(partidosTop20), rivales: agruparPorRival(partidosTop20) }), [partidosTop20]);
   const fueraTop20Stats = useMemo(() => ({ ...calcEstadisticasJuego(partidosFueraTop20), rivales: agruparPorRival(partidosFueraTop20) }), [partidosFueraTop20]);
 
+  // Rendimiento y Estadísticas por Tipo de Torneo o Partido
+  const torneosStats = useMemo(() => {
+    const baseClaves = new Set(tiposTorneoCatalogo.map(normalizarTextoClave));
+    const extras = [];
+    partidos.forEach(p => {
+      const nombreNorm = normalizarTipoTorneo(p.tipo);
+      const clave = normalizarTextoClave(nombreNorm);
+      if (clave && !baseClaves.has(clave)) {
+        baseClaves.add(clave);
+        extras.push(nombreNorm);
+      }
+    });
+
+    const listaTorneos = [...tiposTorneoCatalogo, ...extras];
+    return listaTorneos
+      .map(t => {
+        const claveObjetivo = normalizarTextoClave(t);
+        const filtrados = partidos.filter(p => normalizarTextoClave(p.tipo) === claveObjetivo);
+        return {
+          nombre: t,
+          ...calcMetricas(filtrados),
+          stats: calcEstadisticasJuego(filtrados),
+          rivales: agruparPorRival(filtrados)
+        };
+      })
+      .sort((a, b) => b.total - a.total || b.puntos - a.puntos || a.nombre.localeCompare(b.nombre));
+  }, [partidos]);
+
   // Rendimiento y Estadísticas por Confederación
   const confederacionesStats = useMemo(() => {
     const confs = ['Conmebol', 'Concacaf', 'AFC', 'OFC', 'UEFA', 'CAF'];
@@ -1717,7 +1772,15 @@ export default function App() {
           r.st.puntos, r.st.posibles, Number(r.st.rendimiento)
         ]),
         [],
-        ['2. RENDIMIENTO POR CONFEDERACIÓN DEL RIVAL'],
+        ['2. RENDIMIENTO POR TIPO DE TORNEO O PARTIDO'],
+        ['Tipo de Torneo o Partido', 'PJ', 'Ganados', 'Empatados', 'Perdidos', 'GF', 'GC', 'DG', 'Pts Obtenidos', 'Pts Posibles', 'Rendimiento (%)'],
+        ...torneosStats.map(t => [
+          t.nombre, t.total, t.ganados, t.empatados, t.perdidos,
+          t.golesFavor, t.golesContra, t.diferenciaGoles,
+          t.puntos, t.posibles, Number(t.rendimiento)
+        ]),
+        [],
+        ['3. RENDIMIENTO POR CONFEDERACIÓN DEL RIVAL'],
         ['Confederación', 'PJ', 'Ganados', 'Empatados', 'Perdidos', 'GF', 'GC', 'DG', 'Pts Obtenidos', 'Pts Posibles', 'Rendimiento (%)'],
         ...confederacionesStats.map(c => [
           c.nombre, c.total, c.ganados, c.empatados, c.perdidos,
@@ -1725,7 +1788,7 @@ export default function App() {
           c.puntos, c.posibles, Number(c.rendimiento)
         ]),
         [],
-        ['3. RENDIMIENTO POR RIVAL (MAYOR A MENOR PARTIDOS)'],
+        ['4. RENDIMIENTO POR RIVAL (MAYOR A MENOR PARTIDOS)'],
         ['Rival', 'Confederación', 'Ranking FIFA', 'PJ', 'G', 'E', 'P', 'GF', 'GC', 'Pts Obt.', 'Pts Pos.', 'Rendimiento (%)'],
         ...rivalesStats.map(r => [
           r.rival, r.confederacion, r.ranking, r.total, r.ganados, r.empatados, r.perdidos,
@@ -1767,11 +1830,15 @@ export default function App() {
         mapStatsRow('Rivales Top 20 (Acumulado)', top20Stats, false),
         mapStatsRow('Rivales Fuera Top 20 (Acumulado)', fueraTop20Stats, false),
         [],
-        ['2. ESTADÍSTICAS POR CONFEDERACIÓN DEL RIVAL'],
+        ['2. ESTADÍSTICAS POR TIPO DE TORNEO O PARTIDO'],
+        ['Tipo de Torneo o Partido', 'PJ', 'Remates', 'Rem. Arco', 'Posesión (%)', 'Pases', 'Prec. Pases (%)', 'Faltas', 'Amarillas', 'Rojas', 'T. Esquina', 'Fuera Lugar'],
+        ...torneosStats.map(t => mapStatsRow(t.nombre, t.stats, false)),
+        [],
+        ['3. ESTADÍSTICAS POR CONFEDERACIÓN DEL RIVAL'],
         ['Confederación', 'PJ', 'Remates', 'Rem. Arco', 'Posesión (%)', 'Pases', 'Prec. Pases (%)', 'Faltas', 'Amarillas', 'Rojas', 'T. Esquina', 'Fuera Lugar'],
         ...confederacionesStats.map(c => mapStatsRow(c.nombre, c.stats, false)),
         [],
-        ['3. ESTADÍSTICAS POR RIVAL (TOTALES ACUMULADOS)'],
+        ['4. ESTADÍSTICAS POR RIVAL (TOTALES ACUMULADOS)'],
         ['Rival', 'PJ', 'Remates', 'Rem. Arco', 'Posesión (%)', 'Pases', 'Prec. Pases (%)', 'Faltas', 'Amarillas', 'Rojas', 'T. Esquina', 'Fuera Lugar'],
         ...rivalesStats.map(r => mapStatsRow(`${r.rival} (#${r.ranking})`, r.stats, false))
       ];
@@ -1892,7 +1959,7 @@ export default function App() {
       golesCol: p.golesCol !== null && p.golesCol !== undefined ? String(p.golesCol) : '',
       golesRiv: p.golesRiv !== null && p.golesRiv !== undefined ? String(p.golesRiv) : '',
       fecha: p.fecha || '',
-      tipo: p.tipo || 'Fecha Fifa',
+      tipo: normalizarTipoTorneo(p.tipo),
       remates: p.remates !== null && p.remates !== undefined ? String(p.remates) : '',
       rematesArco: p.rematesArco !== null && p.rematesArco !== undefined ? String(p.rematesArco) : '',
       posesion: p.posesion !== null && p.posesion !== undefined ? String(p.posesion) : '',
@@ -1929,7 +1996,7 @@ export default function App() {
       golesRiv: gr,
       resultado: res,
       fecha: formData.fecha,
-      tipo: formData.tipo || 'Fecha Fifa',
+      tipo: normalizarTipoTorneo(formData.tipo),
       remates: parseOptInt(formData.remates),
       rematesArco: parseOptInt(formData.rematesArco),
       posesion: parseOptFloat(formData.posesion),
@@ -2335,12 +2402,133 @@ export default function App() {
               </div>
             </div>
 
-            {/* TABLA 2: RENDIMIENTO POR CONFEDERACIÓN */}
+            {/* TABLA 2: RENDIMIENTO POR TIPO DE TORNEO O PARTIDO */}
             <div className="bg-white shadow rounded-lg overflow-hidden">
               <div className="bg-brand-light text-white p-3.5 flex flex-col sm:flex-row items-center justify-between gap-1 px-4 md:px-5">
                 <div className="font-bold text-sm sm:text-base md:text-lg flex items-center space-x-2">
+                  <Award size={20} />
+                  <span>2. Rendimiento por Tipo de Torneo o Partido</span>
+                </div>
+                <span className="text-[11px] md:text-xs text-blue-100">Toca un torneo o partido para desplegar sus rivales</span>
+              </div>
+              <div className="overflow-x-auto">
+                <table className="w-full text-center text-xs md:text-sm">
+                  <thead className="bg-gray-100 text-gray-700 font-semibold">
+                    <tr>
+                      <th className="p-3 border text-left">Tipo de Torneo o Partido</th>
+                      <th className="p-3 border">PJ</th>
+                      <th className="p-3 border">Ganados</th>
+                      <th className="p-3 border">Empatados</th>
+                      <th className="p-3 border">Perdidos</th>
+                      <th className="p-3 border">Pts Obtenidos</th>
+                      <th className="p-3 border">Pts Posibles</th>
+                      <th className="p-3 border bg-blue-50">Rendimiento (%)</th>
+                      <th className="p-3 border w-36">Gráfico</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {torneosStats.map((t, idx) => {
+                      const isExpanded = !!expandedTorneos[t.nombre];
+                      const canExpand = t.rivales.length > 0;
+                      return (
+                        <React.Fragment key={t.nombre}>
+                          <tr
+                            onClick={() => canExpand && setExpandedTorneos(prev => ({ ...prev, [t.nombre]: !prev[t.nombre] }))}
+                            className={`border-b transition ${
+                              canExpand ? 'cursor-pointer hover:bg-blue-50/70' : ''
+                            } ${isExpanded ? 'bg-blue-50/50' : idx % 2 === 1 ? 'bg-gray-50' : 'bg-white'}`}
+                          >
+                            <td className="p-3 font-semibold text-left text-gray-800">
+                              <div className="flex items-center justify-between gap-2">
+                                <div className="flex items-center space-x-2">
+                                  {canExpand ? (
+                                    isExpanded ? (
+                                      <ChevronDown size={16} className="text-brand-light shrink-0" />
+                                    ) : (
+                                      <ChevronRight size={16} className="text-gray-400 shrink-0" />
+                                    )
+                                  ) : (
+                                    <span className="w-4 inline-block" />
+                                  )}
+                                  <span>{t.nombre}</span>
+                                </div>
+                                <span className="text-[11px] font-medium px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 border border-gray-200 whitespace-nowrap">
+                                  {t.rivales.length} {t.rivales.length === 1 ? 'rival' : 'rivales'}
+                                </span>
+                              </div>
+                            </td>
+                            <td className="p-3 font-medium">{t.total}</td>
+                            <td className="p-3 text-green-700 font-medium">{t.ganados}</td>
+                            <td className="p-3 text-amber-700 font-medium">{t.empatados}</td>
+                            <td className="p-3 text-red-700 font-medium">{t.perdidos}</td>
+                            <td className="p-3 font-semibold">{t.puntos}</td>
+                            <td className="p-3 text-gray-500">{t.posibles}</td>
+                            <td className="p-3 font-bold text-brand-dark bg-blue-50/40">{t.rendimiento}%</td>
+                            <td className="p-3">
+                              <div className="w-full bg-gray-200 rounded-full h-2.5">
+                                <div className="bg-brand-light h-2.5 rounded-full" style={{ width: `${Math.min(100, t.rendimientoNum)}%` }}></div>
+                              </div>
+                            </td>
+                          </tr>
+
+                          {canExpand && isExpanded && (
+                            <>
+                              <tr className="bg-slate-100/90 text-[11px] uppercase tracking-wider text-slate-600 border-b">
+                                <td className="py-1.5 px-3 pl-9 text-left font-bold" colSpan={9}>
+                                  Rivales enfrentados — {t.nombre}
+                                </td>
+                              </tr>
+                              {t.rivales.map((riv) => (
+                                <tr key={`${t.nombre}-${riv.rival}`} className="bg-slate-50/80 hover:bg-slate-100/80 border-b border-slate-200/70 text-xs">
+                                  <td className="py-2 px-3 pl-9 text-left">
+                                    <div className="flex flex-wrap items-center gap-1.5">
+                                      <span className="text-slate-400">↳</span>
+                                      <span className="font-semibold text-gray-800">{riv.rival}</span>
+                                      <span className={`px-1.5 py-0.2 rounded text-[10px] font-bold ${
+                                        riv.ranking <= 10
+                                          ? 'bg-red-100 text-red-700'
+                                          : riv.ranking <= 20
+                                          ? 'bg-amber-100 text-amber-800'
+                                          : 'bg-blue-100 text-brand-dark'
+                                      }`}>
+                                        #{riv.ranking}
+                                      </span>
+                                      <span className="text-[10px] text-gray-500">({riv.confederacion})</span>
+                                    </div>
+                                  </td>
+                                  <td className="py-2 px-3 font-medium text-gray-700">{riv.total}</td>
+                                  <td className="py-2 px-3 text-green-700">{riv.ganados}</td>
+                                  <td className="py-2 px-3 text-amber-700">{riv.empatados}</td>
+                                  <td className="py-2 px-3 text-red-700">{riv.perdidos}</td>
+                                  <td className="py-2 px-3 font-semibold text-gray-800">{riv.puntos}</td>
+                                  <td className="py-2 px-3 text-gray-500">{riv.posibles}</td>
+                                  <td className="py-2 px-3 font-bold text-brand-dark bg-blue-50/30">{riv.rendimiento}%</td>
+                                  <td className="py-2 px-3">
+                                    <div className="w-full bg-gray-200 rounded-full h-1.5">
+                                      <div
+                                        className="bg-brand-light h-1.5 rounded-full opacity-80"
+                                        style={{ width: `${Math.min(100, riv.rendimientoNum)}%` }}
+                                      ></div>
+                                    </div>
+                                  </td>
+                                </tr>
+                              ))}
+                            </>
+                          )}
+                        </React.Fragment>
+                      );
+                    })}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            {/* TABLA 3: RENDIMIENTO POR CONFEDERACIÓN */}
+            <div className="bg-white shadow rounded-lg overflow-hidden">
+              <div className="bg-brand-dark text-white p-3.5 flex flex-col sm:flex-row items-center justify-between gap-1 px-4 md:px-5">
+                <div className="font-bold text-sm sm:text-base md:text-lg flex items-center space-x-2">
                   <Globe size={20} />
-                  <span>2. Rendimiento por Confederación del Rival</span>
+                  <span>3. Rendimiento por Confederación del Rival</span>
                 </div>
                 <span className="text-[11px] md:text-xs text-blue-100">Toca una confederación para desplegar sus rivales</span>
               </div>
@@ -2450,11 +2638,11 @@ export default function App() {
               </div>
             </div>
 
-            {/* TABLA 3: RENDIMIENTO POR RIVAL */}
+            {/* TABLA 4: RENDIMIENTO POR RIVAL */}
             <div className="bg-white shadow rounded-lg overflow-hidden">
-              <div className="bg-brand-dark text-white p-3.5 font-bold text-sm sm:text-base md:text-lg flex items-center justify-center space-x-2">
+              <div className="bg-brand-light text-white p-3.5 font-bold text-sm sm:text-base md:text-lg flex items-center justify-center space-x-2">
                 <Users size={20} />
-                <span>3. Rendimiento por Rival (Ordenado de Mayor a Menor Cantidad de Partidos)</span>
+                <span>4. Rendimiento por Rival (Ordenado de Mayor a Menor Cantidad de Partidos)</span>
               </div>
               <div className="overflow-x-auto">
                 <table className="w-full text-center text-xs md:text-sm">
@@ -2667,12 +2855,113 @@ export default function App() {
               </div>
             </div>
 
-            {/* TABLA 2: ESTADÍSTICAS POR CONFEDERACIÓN DEL RIVAL */}
+            {/* TABLA 2: ESTADÍSTICAS POR TIPO DE TORNEO O PARTIDO */}
             <div className="bg-white shadow rounded-lg overflow-hidden">
               <div className="bg-brand-light text-white p-3.5 flex flex-col sm:flex-row items-center justify-between gap-1 px-4 md:px-5">
                 <div className="font-bold text-sm sm:text-base md:text-lg flex items-center space-x-2">
+                  <Award size={20} />
+                  <span>2. Estadísticas por Tipo de Torneo o Partido</span>
+                </div>
+                <span className="text-[11px] md:text-xs text-blue-100">Toca un torneo o partido para desplegar sus rivales</span>
+              </div>
+              <div className="overflow-x-auto">
+                <table className="w-full text-center text-xs md:text-sm whitespace-nowrap">
+                  <thead className="bg-gray-100 text-gray-700 font-semibold">
+                    <tr>
+                      <th className="p-3 border text-left">Tipo de Torneo o Partido</th>
+                      <th className="p-3 border">PJ</th>
+                      <th className="p-3 border">Remates</th>
+                      <th className="p-3 border">Rem. Arco</th>
+                      <th className="p-3 border bg-blue-50">Posesión</th>
+                      <th className="p-3 border">Pases</th>
+                      <th className="p-3 border bg-green-50">Prec. Pases</th>
+                      <th className="p-3 border">Faltas</th>
+                      <th className="p-3 border">Amarillas</th>
+                      <th className="p-3 border">Rojas</th>
+                      <th className="p-3 border">T. Esquina</th>
+                      <th className="p-3 border">Fuera Lugar</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {torneosStats.map((t, idx) => {
+                      const isExpanded = !!expandedStatsTorneos[t.nombre];
+                      const canExpand = t.rivales.length > 0;
+                      return (
+                        <React.Fragment key={t.nombre}>
+                          <tr
+                            onClick={() => canExpand && setExpandedStatsTorneos(prev => ({ ...prev, [t.nombre]: !prev[t.nombre] }))}
+                            className={`border-b transition ${
+                              canExpand ? 'cursor-pointer hover:bg-blue-50/70' : ''
+                            } ${isExpanded ? 'bg-blue-50/50' : idx % 2 === 1 ? 'bg-gray-50' : 'bg-white'}`}
+                          >
+                            <td className="p-3 font-semibold text-left text-gray-800">
+                              <div className="flex items-center justify-between gap-2">
+                                <div className="flex items-center space-x-2">
+                                  {canExpand ? (
+                                    isExpanded ? (
+                                      <ChevronDown size={16} className="text-brand-light shrink-0" />
+                                    ) : (
+                                      <ChevronRight size={16} className="text-gray-400 shrink-0" />
+                                    )
+                                  ) : (
+                                    <span className="w-4 inline-block" />
+                                  )}
+                                  <span>{t.nombre}</span>
+                                </div>
+                                <span className="text-[11px] font-medium px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 border border-gray-200">
+                                  {t.rivales.length}
+                                </span>
+                              </div>
+                            </td>
+                            <td className="p-2.5 font-semibold">{t.total}</td>
+                            {renderStatsCells(t.stats)}
+                          </tr>
+
+                          {canExpand && isExpanded && (
+                            <>
+                              <tr className="bg-slate-100/90 text-[11px] uppercase tracking-wider text-slate-600 border-b">
+                                <td className="py-1.5 px-3 pl-9 text-left font-bold" colSpan={12}>
+                                  Estadísticas por rival — {t.nombre}
+                                </td>
+                              </tr>
+                              {t.rivales.map((riv) => (
+                                <tr key={`st-${t.nombre}-${riv.rival}`} className="bg-slate-50/80 hover:bg-slate-100/80 border-b border-slate-200/70 text-xs">
+                                  <td className="py-2 px-3 pl-9 text-left">
+                                    <div className="flex items-center gap-1.5">
+                                      <span className="text-slate-400">↳</span>
+                                      <span className="font-semibold text-gray-800">{riv.rival}</span>
+                                      <span className={`px-1.5 py-0.2 rounded text-[10px] font-bold ${
+                                        riv.ranking <= 10
+                                          ? 'bg-red-100 text-red-700'
+                                          : riv.ranking <= 20
+                                          ? 'bg-amber-100 text-amber-800'
+                                          : 'bg-blue-100 text-brand-dark'
+                                      }`}>
+                                        #{riv.ranking}
+                                      </span>
+                                      <span className="text-[10px] text-gray-500">({riv.confederacion})</span>
+                                    </div>
+                                  </td>
+                                  <td className="py-2 px-2.5 font-medium text-gray-700">{riv.total}</td>
+                                  {renderStatsCells(riv.stats)}
+                                </tr>
+                              ))}
+                            </>
+                          )}
+                        </React.Fragment>
+                      );
+                    })}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            {/* TABLA 3: ESTADÍSTICAS POR CONFEDERACIÓN DEL RIVAL */}
+            <div className="bg-white shadow rounded-lg overflow-hidden">
+              <div className="bg-brand-dark text-white p-3.5 flex flex-col sm:flex-row items-center justify-between gap-1 px-4 md:px-5">
+                <div className="font-bold text-sm sm:text-base md:text-lg flex items-center space-x-2">
                   <Globe size={20} />
-                  <span>2. Estadísticas por Confederación del Rival</span>
+                  <span>3. Estadísticas por Confederación del Rival</span>
                 </div>
                 <span className="text-[11px] md:text-xs text-blue-100">Toca una confederación para desplegar sus rivales</span>
               </div>
@@ -2762,11 +3051,11 @@ export default function App() {
               </div>
             </div>
 
-            {/* TABLA 3: ESTADÍSTICAS POR RIVAL */}
+            {/* TABLA 4: ESTADÍSTICAS POR RIVAL */}
             <div className="bg-white shadow rounded-lg overflow-hidden">
-              <div className="bg-brand-dark text-white p-3.5 font-bold text-sm sm:text-base md:text-lg flex items-center justify-center space-x-2">
+              <div className="bg-brand-light text-white p-3.5 font-bold text-sm sm:text-base md:text-lg flex items-center justify-center space-x-2">
                 <Users size={20} />
-                <span>3. Estadísticas por Rival (Ordenado de Mayor a Menor Cantidad de Partidos)</span>
+                <span>4. Estadísticas por Rival (Ordenado de Mayor a Menor Cantidad de Partidos)</span>
               </div>
               <div className="overflow-x-auto">
                 <table className="w-full text-center text-xs md:text-sm whitespace-nowrap">
@@ -3329,14 +3618,17 @@ export default function App() {
                         />
                       </div>
                       <div>
-                        <label className="block text-sm font-bold text-gray-700">Competencia / Tipo</label>
-                        <input
-                          type="text"
-                          placeholder="Ej. Fecha Fifa, Copa América..."
+                        <label className="block text-sm font-bold text-gray-700">Tipo de Torneo o Partido *</label>
+                        <select
+                          required
                           value={formData.tipo}
                           onChange={e => setFormData({ ...formData, tipo: e.target.value })}
-                          className="w-full p-2.5 border rounded-lg mt-1"
-                        />
+                          className="w-full p-2.5 border rounded-lg mt-1 bg-white"
+                        >
+                          {tiposTorneoCatalogo.map(t => (
+                            <option key={t} value={t}>{t}</option>
+                          ))}
+                        </select>
                       </div>
                     </div>
                   </div>
